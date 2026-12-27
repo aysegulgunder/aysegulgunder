@@ -1,16 +1,14 @@
-## Hi there 👋
+# Merhaba, Ben Ayşegül Günder 👋
 
-<!--
-**aysegulgunder/aysegulgunder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Uşak Üniversitesi** Bilgisayar Programcılığı 1. sınıf öğrencisiyim.  
+🌱 Yazılım geliştirme yolculuğuma yeni başladım; temel bilgisayar bilimleri, algoritma mantığı ve programlama temelleri üzerine çalışıyorum.  
+🎯 Hedefim ön lisans eğitimimi yüksek başarıyla tamamlayıp DGS ile 4 yıllık lisans eğitimine geçmek ve kendimi yazılım alanında geliştirmek.
 
-Here are some ideas to get you started:
+### 📚 Şu An Odaklandığım Alanlar
+- Temel Bilgisayar Bilimleri ve İşletim Sistemleri
+- Algoritma Mantığı ve Problem Çözme
+- Git & GitHub Kullanımı (Versiyon Kontrol Sistemleri)
+- Web Teknolojileri Temelleri (Öğrenme Aşamasında)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 İletişim
+- E-posta: aysegulll4321@gmail.com
