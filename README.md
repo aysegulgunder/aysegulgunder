@@ -11,4 +11,4 @@
 - Web Teknolojileri Temelleri (Öğrenme Aşamasında)
 
 ### 📫 İletişim
-- E-posta: aysegulll4321@gmail.com
+- E-posta: 262855090@ogr.usak.edu.tr
